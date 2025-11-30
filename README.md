@@ -8,6 +8,6 @@ of the text file provided depending on the n-grams the more n-grams that are use
 1. Prompts user to input a filename, then proceeds to ask for the n-grams, lastly asks the total number of words to generate.
 2. The user is then prompted to build, print, generate text, start over, or to exit. User must always choose to build before choosing to generate text or print.
 3. The program then proceeds to build the map of words to prefixes.
-4. When generating text, the program randomly chooses a word to begin with then proceeds to randomly choose the word's suffix until the n-gram is meant and continues choosing a new random word
-   until the number of words to be generated have been met. 
+4. When generating text, the program randomly chooses a word to begin with then proceeds to randomly choose the word's suffix until the n-gram is met and repeats this process until the
+   total number of words to be generated is met.
 
