@@ -11,3 +11,4 @@ of the text file provided depending on the n-grams the more n-grams that are use
 4. When generating text, the program randomly chooses a word to begin with then proceeds to randomly choose the word's suffix until the n-gram is met and repeats this process until the
    total number of words to be generated is met.
 
+[Short Demo](https://drive.google.com/file/d/15ueMVTftSauXI80NGEhhC_Bq1_SiM-Z2/view?usp=sharing)
